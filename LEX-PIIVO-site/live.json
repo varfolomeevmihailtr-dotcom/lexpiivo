@@ -1,6 +1,6 @@
 {
   "codes": {
-    "checked_at": "2026-11-28T15:40:04Z",
+    "checked_at": "2026-11-28T23:44:58Z",
     "source": "https://lastasylum.gg/en/codes",
     "active": [
       "LATHX26",
@@ -57,228 +57,186 @@
     ]
   },
   "alliance": {
-    "checked_at": "2026-11-28T15:40:06Z",
+    "checked_at": "2026-11-28T23:45:01Z",
     "source": "https://lastasylum.gg/en/leaderboard/alliance/67132942",
     "server": 347,
     "name": "[ LEX ] PIIVO",
     "member_count": 99,
-    "roster_power_sum": "3646533938",
+    "roster_power_sum": "3364404886",
     "members": [
       {
+        "nickname": "Buhayagryaz",
+        "power": 68552573,
+        "rank": "R3",
+        "game_player_id": "371436527963"
+      },
+      {
         "nickname": "BezumeC",
-        "power": 73033025,
+        "power": 66621845,
         "rank": "R3",
         "game_player_id": "371980222811"
       },
       {
         "nickname": "AvaTarkа",
-        "power": 69559694,
+        "power": 66507996,
         "rank": "R3",
         "game_player_id": "366254883163"
       },
       {
         "nickname": "yu’lsv",
-        "power": 68642027,
+        "power": 66378915,
         "rank": "R3",
         "game_player_id": "373984723291"
       },
       {
-        "nickname": "Buhayagryaz",
-        "power": 68442678,
-        "rank": "R3",
-        "game_player_id": "371436527963"
-      },
-      {
-        "nickname": "Valenciaga",
-        "power": 64029383,
-        "rank": "R4",
-        "game_player_id": "372027261275"
-      },
-      {
         "nickname": "Владленович",
-        "power": 63680902,
+        "power": 63342390,
         "rank": "R3",
         "game_player_id": "366664802651"
       },
       {
-        "nickname": "Lalilap””",
-        "power": 62528526,
-        "rank": "R3",
-        "game_player_id": "372026589531"
-      },
-      {
-        "nickname": "Mimivirus",
-        "power": 61821817,
-        "rank": "R3",
-        "game_player_id": "371553206619"
-      },
-      {
-        "nickname": "NovaNika",
-        "power": 61093278,
-        "rank": "R3",
-        "game_player_id": "375332872539"
-      },
-      {
         "nickname": "Добряк89",
-        "power": 58335568,
+        "power": 57473274,
         "rank": "R4",
         "game_player_id": "366784512347"
       },
       {
-        "nickname": "Кэприсия",
-        "power": 58314080,
+        "nickname": "Lalilap””",
+        "power": 52671361,
         "rank": "R3",
-        "game_player_id": "368480674139"
+        "game_player_id": "372026589531"
       },
       {
         "nickname": "6ixx",
-        "power": 57502439,
+        "power": 52205699,
         "rank": "R4",
         "game_player_id": "372134789467"
       },
       {
-        "nickname": "CORONZON",
-        "power": 55599806,
-        "rank": "R4",
-        "game_player_id": "379919016283"
-      },
-      {
-        "nickname": "Rzhev",
-        "power": 54084679,
-        "rank": "R3",
-        "game_player_id": "369809727835"
-      },
-      {
-        "nickname": "Stex988",
-        "power": 53353926,
-        "rank": "R3",
-        "game_player_id": "372189962587"
-      },
-      {
-        "nickname": "darriko",
-        "power": 51788915,
-        "rank": "R4",
-        "game_player_id": "391635812699"
-      },
-      {
         "nickname": "алимпум",
-        "power": 51430946,
+        "power": 51643953,
         "rank": "R3",
         "game_player_id": "373526487387"
       },
       {
-        "nickname": "Rinаа",
-        "power": 49910692,
+        "nickname": "Rzhev",
+        "power": 51229612,
         "rank": "R3",
-        "game_player_id": "366512382299"
+        "game_player_id": "369809727835"
+      },
+      {
+        "nickname": "Kitiketik",
+        "power": 50723731,
+        "rank": "R3",
+        "game_player_id": "369483039067"
+      },
+      {
+        "nickname": "Insektecyd",
+        "power": 50491219,
+        "rank": "R3",
+        "game_player_id": "370177270107"
+      },
+      {
+        "nickname": "Valenciaga",
+        "power": 49979854,
+        "rank": "R4",
+        "game_player_id": "372027261275"
       },
       {
         "nickname": "•BOUNTY•",
-        "power": 49487830,
+        "power": 49400070,
         "rank": "R3",
         "game_player_id": "370216075611"
       },
       {
         "nickname": "Lelikkaramelkina",
-        "power": 48629011,
+        "power": 49338041,
         "rank": "R3",
         "game_player_id": "366198841691"
       },
       {
-        "nickname": "Insektecyd",
-        "power": 48137966,
-        "rank": "R3",
-        "game_player_id": "370177270107"
-      },
-      {
-        "nickname": "Kitiketik",
-        "power": 48095094,
-        "rank": "R3",
-        "game_player_id": "369483039067"
-      },
-      {
         "nickname": "DJU",
-        "power": 47508724,
+        "power": 48477987,
         "rank": "R4",
         "game_player_id": "371337838939"
       },
       {
-        "nickname": "Devilskill",
-        "power": 46698624,
+        "nickname": "Кэприсия",
+        "power": 47299933,
         "rank": "R3",
-        "game_player_id": "370400092507"
+        "game_player_id": "368480674139"
+      },
+      {
+        "nickname": "CORONZON",
+        "power": 47136035,
+        "rank": "R4",
+        "game_player_id": "379919016283"
       },
       {
         "nickname": "누나~",
-        "power": 46547527,
+        "power": 46936294,
         "rank": "R3",
         "game_player_id": "365995680091"
       },
       {
-        "nickname": "YoganYoYo",
-        "power": 46083534,
-        "rank": "R2",
-        "game_player_id": "371715211611"
+        "nickname": "Rinаа",
+        "power": 45259592,
+        "rank": "R3",
+        "game_player_id": "366512382299"
       },
       {
-        "nickname": "Gesha0",
-        "power": 45779185,
+        "nickname": "Stex988",
+        "power": 44674739,
         "rank": "R3",
-        "game_player_id": "368218423643"
-      },
-      {
-        "nickname": "Yarrikk",
-        "power": 44674706,
-        "rank": "R3",
-        "game_player_id": "369111458139"
+        "game_player_id": "372189962587"
       },
       {
         "nickname": "DocNAM",
-        "power": 43688762,
+        "power": 44659560,
         "rank": "R3",
         "game_player_id": "367796035931"
       },
       {
-        "nickname": "TexxиШекк",
-        "power": 42883711,
+        "nickname": "darriko",
+        "power": 44495766,
         "rank": "R4",
-        "game_player_id": "371916087643"
+        "game_player_id": "391635812699"
       },
       {
-        "nickname": "6eJIo4ka",
-        "power": 42546363,
-        "rank": "R2",
-        "game_player_id": "369855627611"
-      },
-      {
-        "nickname": "Danya722",
-        "power": 42362690,
+        "nickname": "Mimivirus",
+        "power": 44326228,
         "rank": "R3",
-        "game_player_id": "372113465691"
+        "game_player_id": "371553206619"
+      },
+      {
+        "nickname": "БабаKапа",
+        "power": 43165136,
+        "rank": "R3",
+        "game_player_id": "373202370907"
       },
       {
         "nickname": "Парампіту",
-        "power": 41891045,
+        "power": 42611017,
         "rank": "R3",
         "game_player_id": "374460383579"
       },
       {
-        "nickname": "태희",
-        "power": 41822232,
-        "rank": "R5",
-        "game_player_id": "371013476699"
+        "nickname": "Danya722",
+        "power": 42401490,
+        "rank": "R3",
+        "game_player_id": "372113465691"
       },
       {
-        "nickname": "Kilkameow",
-        "power": 41536512,
-        "rank": "R3",
-        "game_player_id": "373977948507"
+        "nickname": "6eJIo4ka",
+        "power": 42284190,
+        "rank": "R2",
+        "game_player_id": "369855627611"
       },
       {
-        "nickname": "БабаKапа",
-        "power": 41080175,
-        "rank": "R3",
-        "game_player_id": "373202370907"
+        "nickname": "YoganYoYo",
+        "power": 41106789,
+        "rank": "R2",
+        "game_player_id": "371715211611"
       },
       {
         "nickname": "Dr110411",
@@ -299,76 +257,88 @@
         "game_player_id": "369116389723"
       },
       {
-        "nickname": "золотаялилия",
-        "power": 39742765,
+        "nickname": "Eclaira",
+        "power": 39983867,
         "rank": "R3",
-        "game_player_id": "373901828443"
+        "game_player_id": "369742397787"
       },
       {
         "nickname": "Ташунька",
-        "power": 39303160,
+        "power": 39312695,
         "rank": "R3",
         "game_player_id": "372902527323"
       },
       {
-        "nickname": "erosphyche",
-        "power": 39290102,
-        "rank": "R3",
-        "game_player_id": "372098793819"
-      },
-      {
         "nickname": "Драка•за•Рис",
-        "power": 39001116,
+        "power": 38851584,
         "rank": "R4",
         "game_player_id": "370951553371"
       },
       {
         "nickname": "VOLk",
-        "power": 38626863,
+        "power": 38517718,
         "rank": "R3",
         "game_player_id": "374855352667"
       },
       {
         "nickname": "вотвам",
-        "power": 38125771,
+        "power": 38039375,
         "rank": "R2",
         "game_player_id": "367943090523"
       },
       {
-        "nickname": "UniT",
-        "power": 37074086,
+        "nickname": "Gesha0",
+        "power": 37223753,
         "rank": "R3",
-        "game_player_id": "372037902683"
+        "game_player_id": "368218423643"
       },
       {
-        "nickname": "Eclaira",
-        "power": 35736309,
+        "nickname": "erosphyche",
+        "power": 36385052,
         "rank": "R3",
-        "game_player_id": "369742397787"
+        "game_player_id": "372098793819"
       },
       {
-        "nickname": "Dashiks",
-        "power": 34574296,
-        "rank": "R3",
-        "game_player_id": "374813024603"
+        "nickname": "TexxиШекк",
+        "power": 35424818,
+        "rank": "R4",
+        "game_player_id": "371916087643"
       },
       {
-        "nickname": "₽Афродита₽",
-        "power": 34448564,
+        "nickname": "Тоха125",
+        "power": 35040026,
         "rank": "R3",
-        "game_player_id": "373711216987"
+        "game_player_id": "370989646171"
       },
       {
         "nickname": "Легіон",
-        "power": 34166374,
+        "power": 35019013,
         "rank": "R3",
         "game_player_id": "366763229531"
       },
       {
-        "nickname": "Александра1605",
-        "power": 34063679,
+        "nickname": "золотаялилия",
+        "power": 34931365,
         "rank": "R3",
-        "game_player_id": "371014426971"
+        "game_player_id": "373901828443"
+      },
+      {
+        "nickname": "₽Афродита₽",
+        "power": 34606184,
+        "rank": "R3",
+        "game_player_id": "373711216987"
+      },
+      {
+        "nickname": "UniT",
+        "power": 34516096,
+        "rank": "R3",
+        "game_player_id": "372037902683"
+      },
+      {
+        "nickname": "Adelanta96",
+        "power": 34205639,
+        "rank": "R3",
+        "game_player_id": "374704619867"
       },
       {
         "nickname": "nik0sil",
@@ -377,100 +347,94 @@
         "game_player_id": "370501394779"
       },
       {
-        "nickname": "Тоха125",
-        "power": 33277696,
+        "nickname": "NovaNika",
+        "power": 33438484,
         "rank": "R3",
-        "game_player_id": "370989646171"
+        "game_player_id": "375332872539"
       },
       {
-        "nickname": "Adelanta96",
-        "power": 33237614,
+        "nickname": "LutaM",
+        "power": 33298425,
         "rank": "R3",
-        "game_player_id": "374704619867"
-      },
-      {
-        "nickname": "Нюшес",
-        "power": 33194581,
-        "rank": "R3",
-        "game_player_id": "372079714651"
-      },
-      {
-        "nickname": "Оля»",
-        "power": 32537272,
-        "rank": "R3",
-        "game_player_id": "367106113883"
-      },
-      {
-        "nickname": "babayka322",
-        "power": 32216973,
-        "rank": "R3",
-        "game_player_id": "370932064603"
+        "game_player_id": "372259684699"
       },
       {
         "nickname": "Pinky20",
-        "power": 32144488,
+        "power": 33011137,
         "rank": "R2",
         "game_player_id": "366318141787"
       },
       {
-        "nickname": "Оmеn",
-        "power": 31159499,
+        "nickname": "Devilskill",
+        "power": 33007192,
         "rank": "R3",
-        "game_player_id": "372230250843"
+        "game_player_id": "370400092507"
+      },
+      {
+        "nickname": "태희",
+        "power": 31446318,
+        "rank": "R5",
+        "game_player_id": "371013476699"
+      },
+      {
+        "nickname": "Yarrikk",
+        "power": 30866494,
+        "rank": "R3",
+        "game_player_id": "369111458139"
       },
       {
         "nickname": "senp",
-        "power": 30944103,
+        "power": 30808905,
         "rank": "R3",
         "game_player_id": "374512206171"
       },
       {
         "nickname": "Chuvaaaak",
-        "power": 29729341,
+        "power": 30357621,
         "rank": "R3",
         "game_player_id": "368415220059"
       },
       {
-        "nickname": "Amor-fati",
-        "power": 29361878,
+        "nickname": "Sergius76",
+        "power": 29919178,
         "rank": "R3",
-        "game_player_id": "375192379739"
+        "game_player_id": "367699099995"
       },
       {
-        "nickname": "LutaM",
-        "power": 29146420,
+        "nickname": "Оmеn",
+        "power": 29690438,
         "rank": "R3",
-        "game_player_id": "372259684699"
+        "game_player_id": "372230250843"
       },
       {
-        "nickname": "AlexLisBLR",
-        "power": 29035583,
+        "nickname": "A-CENTURION",
+        "power": 28805859,
         "rank": "R3",
-        "game_player_id": "480659202395"
-      },
-      {
-        "nickname": "беZликий",
-        "power": 28720962,
-        "rank": "R2",
-        "game_player_id": "375584604507"
+        "game_player_id": "369781195099"
       },
       {
         "nickname": "Andrei86",
-        "power": 28366593,
+        "power": 28420514,
         "rank": "R3",
         "game_player_id": "374761357659"
       },
       {
-        "nickname": "Brat1525",
-        "power": 28308353,
+        "nickname": "Amor-fati",
+        "power": 28413725,
         "rank": "R3",
-        "game_player_id": "370072977755"
+        "game_player_id": "375192379739"
       },
       {
-        "nickname": "A-CENTURION",
-        "power": 28184159,
+        "nickname": "Kawat0",
+        "power": 28226176,
+        "rank": "R2",
+        "game_player_id": "371242393947"
+      },
+      {
+        "nickname": "AlexLisBLR",
+        "power": 27965868,
         "rank": "R3",
-        "game_player_id": "369781195099"
+        "game_player_id": "480659202395"
       },
       {
         "nickname": "nisheta",
@@ -479,64 +443,58 @@
         "game_player_id": "371311411547"
       },
       {
-        "nickname": "Kawat0",
-        "power": 27618175,
-        "rank": "R2",
-        "game_player_id": "371242393947"
-      },
-      {
-        "nickname": "фунога",
-        "power": 27535193,
+        "nickname": "Kilkameow",
+        "power": 27760021,
         "rank": "R3",
-        "game_player_id": "367160680795"
+        "game_player_id": "373977948507"
       },
       {
         "nickname": "Алла2026",
-        "power": 27303606,
+        "power": 27652292,
         "rank": "R3",
         "game_player_id": "369889124699"
       },
       {
-        "nickname": "Sergius76",
-        "power": 27276855,
+        "nickname": "Brat1525",
+        "power": 27280938,
         "rank": "R3",
-        "game_player_id": "367699099995"
-      },
-      {
-        "nickname": "OLeoSantos",
-        "power": 27005910,
-        "rank": "R2",
-        "game_player_id": "374231195995"
+        "game_player_id": "370072977755"
       },
       {
         "nickname": "LeBanano",
-        "power": 26800542,
+        "power": 27140375,
         "rank": "R3",
         "game_player_id": "367947948379"
       },
       {
+        "nickname": "OLeoSantos",
+        "power": 26986385,
+        "rank": "R2",
+        "game_player_id": "374231195995"
+      },
+      {
+        "nickname": "фунога",
+        "power": 26411334,
+        "rank": "R3",
+        "game_player_id": "367160680795"
+      },
+      {
+        "nickname": "миррарябова",
+        "power": 25781994,
+        "rank": "R3",
+        "game_player_id": "366139867483"
+      },
+      {
         "nickname": "xDoctorPinky",
-        "power": 26584099,
+        "power": 25627826,
         "rank": "R3",
         "game_player_id": "416402948443"
       },
       {
         "nickname": "Invaders",
-        "power": 25850359,
+        "power": 25434599,
         "rank": "R2",
         "game_player_id": "375274004827"
-      },
-      {
-        "nickname": "миррарябова",
-        "power": 25553740,
-        "rank": "R3",
-        "game_player_id": "366139867483"
-      },
-      {
-        "nickname": "DoktorKvin",
-        "power": 25400586,
-        "rank": "R1",
-        "game_player_id": "371075817819"
       },
       {
         "nickname": "Dariiaai",
@@ -551,10 +509,16 @@
         "game_player_id": "374849708379"
       },
       {
-        "nickname": "Новунохудонсор",
-        "power": 23743264,
-        "rank": "R2",
-        "game_player_id": "366083957083"
+        "nickname": "DoktorKvin",
+        "power": 23847596,
+        "rank": "R1",
+        "game_player_id": "371075817819"
+      },
+      {
+        "nickname": "Оля»",
+        "power": 23503818,
+        "rank": "R3",
+        "game_player_id": "367106113883"
       },
       {
         "nickname": "Pynka",
@@ -563,22 +527,34 @@
         "game_player_id": "370168521051"
       },
       {
-        "nickname": "molochnie",
-        "power": 22365411,
-        "rank": "R1",
-        "game_player_id": "373422260571"
-      },
-      {
         "nickname": "Евгений2609",
         "power": 22089719,
         "rank": "R1",
         "game_player_id": "368194421083"
       },
       {
+        "nickname": "Александра1605",
+        "power": 21875606,
+        "rank": "R3",
+        "game_player_id": "371014426971"
+      },
+      {
+        "nickname": "Новунохудонсор",
+        "power": 21851315,
+        "rank": "R2",
+        "game_player_id": "366083957083"
+      },
+      {
         "nickname": "Marik1205",
         "power": 21672301,
         "rank": "R3",
         "game_player_id": "372050575707"
+      },
+      {
+        "nickname": "беZликий",
+        "power": 21662725,
+        "rank": "R2",
+        "game_player_id": "375584604507"
       },
       {
         "nickname": "7bob7",
@@ -588,21 +564,27 @@
       },
       {
         "nickname": "НикSon",
-        "power": 20794608,
+        "power": 21075701,
         "rank": "R2",
         "game_player_id": "372440818011"
       },
       {
-        "nickname": "Vitality91",
-        "power": 20571347,
+        "nickname": "Ася007",
+        "power": 20958024,
         "rank": "R2",
-        "game_player_id": "370461835611"
+        "game_player_id": "371382395227"
       },
       {
-        "nickname": "LЕЕCHI",
-        "power": 20457954,
+        "nickname": "babayka322",
+        "power": 20076250,
         "rank": "R3",
-        "game_player_id": "432340197723"
+        "game_player_id": "370932064603"
+      },
+      {
+        "nickname": "molochnie",
+        "power": 19678285,
+        "rank": "R1",
+        "game_player_id": "373422260571"
       },
       {
         "nickname": "MeriEnt97",
@@ -611,10 +593,16 @@
         "game_player_id": "387648987483"
       },
       {
-        "nickname": "Ася007",
-        "power": 17196953,
+        "nickname": "Vitality91",
+        "power": 18288818,
         "rank": "R2",
-        "game_player_id": "371382395227"
+        "game_player_id": "370461835611"
+      },
+      {
+        "nickname": "Dashiks",
+        "power": 15638170,
+        "rank": "R3",
+        "game_player_id": "374813024603"
       },
       {
         "nickname": "fokir",
@@ -623,16 +611,22 @@
         "game_player_id": "370412314971"
       },
       {
+        "nickname": "LЕЕCHI",
+        "power": 14875175,
+        "rank": "R3",
+        "game_player_id": "432340197723"
+      },
+      {
         "nickname": "VellToriya",
-        "power": 14754137,
+        "power": 14869073,
         "rank": "R2",
         "game_player_id": "474609729883"
       },
       {
-        "nickname": "Нетрезваячистюля",
-        "power": 13575849,
-        "rank": "R1",
-        "game_player_id": "507940880731"
+        "nickname": "Нюшес",
+        "power": 14185822,
+        "rank": "R3",
+        "game_player_id": "372079714651"
       },
       {
         "nickname": "Fratel",
@@ -645,6 +639,12 @@
         "power": 12470018,
         "rank": "R1",
         "game_player_id": "375447142747"
+      },
+      {
+        "nickname": "Нетрезваячистюля",
+        "power": 10993258,
+        "rank": "R1",
+        "game_player_id": "507940880731"
       },
       {
         "nickname": "Ssmit",
@@ -664,66 +664,66 @@
       {
         "rank": 1,
         "name": "[ YGA ] BOOGEYMANWARRIORS",
-        "power": "4391156420",
+        "power": "4397897433",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130089"
       },
       {
         "rank": 2,
         "name": "[ WIN ] Winds of change",
-        "power": "4238415612",
+        "power": "4264448446",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130018"
       },
       {
         "rank": 3,
-        "name": "[ LOS ] Древние",
-        "power": "4008630988",
-        "url": "https://lastasylum.gg/en/leaderboard/alliance/67130033"
+        "name": "[ GOAT ] GOATDE",
+        "power": "3906872197",
+        "url": "https://lastasylum.gg/en/leaderboard/alliance/67131492"
       },
       {
         "rank": 4,
-        "name": "[ GOAT ] GOATDE",
-        "power": "3956122727",
-        "url": "https://lastasylum.gg/en/leaderboard/alliance/67131492"
+        "name": "[ LOS ] Древние",
+        "power": "3757714433",
+        "url": "https://lastasylum.gg/en/leaderboard/alliance/67130033"
       },
       {
         "rank": 5,
         "name": "[ LEX ] PIIVO",
-        "power": "3496315922",
+        "power": "3376452598",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67132942"
       },
       {
         "rank": 6,
         "name": "[ LAW ] TheLaw",
-        "power": "3230192843",
+        "power": "3071552331",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130078"
       },
       {
         "rank": 7,
         "name": "[ Piti ] Pitipiypiy_wiy_wiy",
-        "power": "3058462428",
+        "power": "2918522110",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130725"
       },
       {
         "rank": 8,
         "name": "[ KgB ] Алкаши",
-        "power": "3028536392",
+        "power": "2915576627",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130743"
       },
       {
         "rank": 9,
         "name": "[ BSYV ] ДобрыеЛюди",
-        "power": "2775967422",
+        "power": "2664602323",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67132832"
       },
       {
         "rank": 10,
         "name": "[ LUCK ] Lucky_in_Life",
-        "power": "2575877524",
+        "power": "2488305131",
         "url": "https://lastasylum.gg/en/leaderboard/alliance/67130122"
       }
     ],
     "server_rank": 5,
-    "official_power": "3496315922"
+    "official_power": "3376452598"
   },
   "history": [
     {
@@ -1327,1620 +1327,756 @@
       "roster_power_sum": "3646533938",
       "members": 99,
       "server_rank": 5
+    },
+    {
+      "at": "2026-11-28T23:45:01Z",
+      "official_power": "3376452598",
+      "roster_power_sum": "3364404886",
+      "members": 99,
+      "server_rank": 5
     }
   ],
   "last_changes": [
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371980222811",
-      "nickname": "BezumeC",
-      "old_power": 72254337,
-      "new_power": 73033025,
-      "delta": 778688
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366254883163",
-      "nickname": "AvaTarkа",
-      "old_power": 74590024,
-      "new_power": 69559694,
-      "delta": -5030330
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373984723291",
-      "nickname": "yu’lsv",
-      "old_power": 71153561,
-      "new_power": 68642027,
-      "delta": -2511534
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:371436527963",
       "nickname": "Buhayagryaz",
-      "old_power": 79745443,
-      "new_power": 68442678,
-      "delta": -11302765
+      "old_power": 68442678,
+      "new_power": 68552573,
+      "delta": 109895
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372027261275",
-      "nickname": "Valenciaga",
-      "old_power": 63989978,
-      "new_power": 64029383,
-      "delta": 39405
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371980222811",
+      "nickname": "BezumeC",
+      "old_power": 73033025,
+      "new_power": 66621845,
+      "delta": -6411180
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366254883163",
+      "nickname": "AvaTarkа",
+      "old_power": 69559694,
+      "new_power": 66507996,
+      "delta": -3051698
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373984723291",
+      "nickname": "yu’lsv",
+      "old_power": 68642027,
+      "new_power": 66378915,
+      "delta": -2263112
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:366664802651",
       "nickname": "Владленович",
-      "old_power": 67557344,
-      "new_power": 63680902,
-      "delta": -3876442
+      "old_power": 63680902,
+      "new_power": 63342390,
+      "delta": -338512
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372026589531",
-      "nickname": "Lalilap””",
-      "old_power": 61822363,
-      "new_power": 62528526,
-      "delta": 706163
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371553206619",
-      "nickname": "Mimivirus",
-      "old_power": 61436088,
-      "new_power": 61821817,
-      "delta": 385729
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375332872539",
-      "nickname": "NovaNika",
-      "old_power": 61091482,
-      "new_power": 61093278,
-      "delta": 1796
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:366784512347",
       "nickname": "Добряк89",
-      "old_power": 67849390,
-      "new_power": 58335568,
-      "delta": -9513822
+      "old_power": 58335568,
+      "new_power": 57473274,
+      "delta": -862294
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:368480674139",
-      "nickname": "Кэприсия",
-      "old_power": 63004152,
-      "new_power": 58314080,
-      "delta": -4690072
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372026589531",
+      "nickname": "Lalilap””",
+      "old_power": 62528526,
+      "new_power": 52671361,
+      "delta": -9857165
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:372134789467",
       "nickname": "6ixx",
-      "old_power": 65780280,
-      "new_power": 57502439,
-      "delta": -8277841
+      "old_power": 57502439,
+      "new_power": 52205699,
+      "delta": -5296740
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:379919016283",
-      "nickname": "CORONZON",
-      "old_power": 55605131,
-      "new_power": 55599806,
-      "delta": -5325
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369809727835",
-      "nickname": "Rzhev",
-      "old_power": 62348727,
-      "new_power": 54084679,
-      "delta": -8264048
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372189962587",
-      "nickname": "Stex988",
-      "old_power": 53283746,
-      "new_power": 53353926,
-      "delta": 70180
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:373526487387",
       "nickname": "алимпум",
-      "old_power": 50977943,
-      "new_power": 51430946,
-      "delta": 453003
+      "old_power": 51430946,
+      "new_power": 51643953,
+      "delta": 213007
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366512382299",
-      "nickname": "Rinаа",
-      "old_power": 59518459,
-      "new_power": 49910692,
-      "delta": -9607767
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369809727835",
+      "nickname": "Rzhev",
+      "old_power": 54084679,
+      "new_power": 51229612,
+      "delta": -2855067
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370216075611",
-      "nickname": "•BOUNTY•",
-      "old_power": 49476450,
-      "new_power": 49487830,
-      "delta": 11380
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366198841691",
-      "nickname": "Lelikkaramelkina",
-      "old_power": 48474344,
-      "new_power": 48629011,
-      "delta": 154667
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370177270107",
-      "nickname": "Insektecyd",
-      "old_power": 57391657,
-      "new_power": 48137966,
-      "delta": -9253691
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:369483039067",
       "nickname": "Kitiketik",
-      "old_power": 68436032,
-      "new_power": 48095094,
-      "delta": -20340938
+      "old_power": 48095094,
+      "new_power": 50723731,
+      "delta": 2628637
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370177270107",
+      "nickname": "Insektecyd",
+      "old_power": 48137966,
+      "new_power": 50491219,
+      "delta": 2353253
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372027261275",
+      "nickname": "Valenciaga",
+      "old_power": 64029383,
+      "new_power": 49979854,
+      "delta": -14049529
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370216075611",
+      "nickname": "•BOUNTY•",
+      "old_power": 49487830,
+      "new_power": 49400070,
+      "delta": -87760
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366198841691",
+      "nickname": "Lelikkaramelkina",
+      "old_power": 48629011,
+      "new_power": 49338041,
+      "delta": 709030
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:371337838939",
       "nickname": "DJU",
-      "old_power": 65140710,
-      "new_power": 47508724,
-      "delta": -17631986
+      "old_power": 47508724,
+      "new_power": 48477987,
+      "delta": 969263
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370400092507",
-      "nickname": "Devilskill",
-      "old_power": 46759172,
-      "new_power": 46698624,
-      "delta": -60548
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368480674139",
+      "nickname": "Кэприсия",
+      "old_power": 58314080,
+      "new_power": 47299933,
+      "delta": -11014147
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:379919016283",
+      "nickname": "CORONZON",
+      "old_power": 55599806,
+      "new_power": 47136035,
+      "delta": -8463771
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:365995680091",
       "nickname": "누나~",
-      "old_power": 59039515,
-      "new_power": 46547527,
-      "delta": -12491988
+      "old_power": 46547527,
+      "new_power": 46936294,
+      "delta": 388767
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371715211611",
-      "nickname": "YoganYoYo",
-      "old_power": 38240283,
-      "new_power": 46083534,
-      "delta": 7843251
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366512382299",
+      "nickname": "Rinаа",
+      "old_power": 49910692,
+      "new_power": 45259592,
+      "delta": -4651100
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:368218423643",
-      "nickname": "Gesha0",
-      "old_power": 45722809,
-      "new_power": 45779185,
-      "delta": 56376
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372189962587",
+      "nickname": "Stex988",
+      "old_power": 53353926,
+      "new_power": 44674739,
+      "delta": -8679187
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369111458139",
-      "nickname": "Yarrikk",
-      "old_power": 43685218,
-      "new_power": 44674706,
-      "delta": 989488
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:367796035931",
       "nickname": "DocNAM",
-      "old_power": 43622886,
-      "new_power": 43688762,
-      "delta": 65876
+      "old_power": 43688762,
+      "new_power": 44659560,
+      "delta": 970798
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371916087643",
-      "nickname": "TexxиШекк",
-      "old_power": 47304437,
-      "new_power": 42883711,
-      "delta": -4420726
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:391635812699",
+      "nickname": "darriko",
+      "old_power": 51788915,
+      "new_power": 44495766,
+      "delta": -7293149
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369855627611",
-      "nickname": "6eJIo4ka",
-      "old_power": 42046708,
-      "new_power": 42546363,
-      "delta": 499655
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371553206619",
+      "nickname": "Mimivirus",
+      "old_power": 61821817,
+      "new_power": 44326228,
+      "delta": -17495589
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372113465691",
-      "nickname": "Danya722",
-      "old_power": 42350400,
-      "new_power": 42362690,
-      "delta": 12290
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374460383579",
-      "nickname": "Парампіту",
-      "old_power": 41896370,
-      "new_power": 41891045,
-      "delta": -5325
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371013476699",
-      "nickname": "태희",
-      "old_power": 41480113,
-      "new_power": 41822232,
-      "delta": 342119
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373977948507",
-      "nickname": "Kilkameow",
-      "old_power": 39775899,
-      "new_power": 41536512,
-      "delta": 1760613
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:373202370907",
       "nickname": "БабаKапа",
-      "old_power": 49778902,
-      "new_power": 41080175,
-      "delta": -8698727
+      "old_power": 41080175,
+      "new_power": 43165136,
+      "delta": 2084961
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374319341915",
-      "nickname": "Dr110411",
-      "old_power": 41477204,
-      "new_power": 40997670,
-      "delta": -479534
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374460383579",
+      "nickname": "Парампіту",
+      "old_power": 41891045,
+      "new_power": 42611017,
+      "delta": 719972
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373567758683",
-      "nickname": "TyrbinaWR",
-      "old_power": 40132056,
-      "new_power": 40527399,
-      "delta": 395343
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372113465691",
+      "nickname": "Danya722",
+      "old_power": 42362690,
+      "new_power": 42401490,
+      "delta": 38800
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369116389723",
-      "nickname": "Zlobniy69",
-      "old_power": 37501628,
-      "new_power": 40332348,
-      "delta": 2830720
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369855627611",
+      "nickname": "6eJIo4ka",
+      "old_power": 42546363,
+      "new_power": 42284190,
+      "delta": -262173
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373901828443",
-      "nickname": "золотаялилия",
-      "old_power": 55737319,
-      "new_power": 39742765,
-      "delta": -15994554
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371715211611",
+      "nickname": "YoganYoYo",
+      "old_power": 46083534,
+      "new_power": 41106789,
+      "delta": -4976745
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372902527323",
-      "nickname": "Ташунька",
-      "old_power": 39173319,
-      "new_power": 39303160,
-      "delta": 129841
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372098793819",
-      "nickname": "erosphyche",
-      "old_power": 46528907,
-      "new_power": 39290102,
-      "delta": -7238805
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370951553371",
-      "nickname": "Драка•за•Рис",
-      "old_power": 48248331,
-      "new_power": 39001116,
-      "delta": -9247215
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374855352667",
-      "nickname": "VOLk",
-      "old_power": 37195632,
-      "new_power": 38626863,
-      "delta": 1431231
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:367943090523",
-      "nickname": "вотвам",
-      "old_power": 39085343,
-      "new_power": 38125771,
-      "delta": -959572
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372037902683",
-      "nickname": "UniT",
-      "old_power": 37065018,
-      "new_power": 37074086,
-      "delta": 9068
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:369742397787",
       "nickname": "Eclaira",
-      "old_power": 42812739,
-      "new_power": 35736309,
-      "delta": -7076430
+      "old_power": 35736309,
+      "new_power": 39983867,
+      "delta": 4247558
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374813024603",
-      "nickname": "Dashiks",
-      "old_power": 34586011,
-      "new_power": 34574296,
-      "delta": -11715
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372902527323",
+      "nickname": "Ташунька",
+      "old_power": 39303160,
+      "new_power": 39312695,
+      "delta": 9535
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373711216987",
-      "nickname": "₽Афродита₽",
-      "old_power": 42215609,
-      "new_power": 34448564,
-      "delta": -7767045
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370951553371",
+      "nickname": "Драка•за•Рис",
+      "old_power": 39001116,
+      "new_power": 38851584,
+      "delta": -149532
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366763229531",
-      "nickname": "Легіон",
-      "old_power": 34181284,
-      "new_power": 34166374,
-      "delta": -14910
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374855352667",
+      "nickname": "VOLk",
+      "old_power": 38626863,
+      "new_power": 38517718,
+      "delta": -109145
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371014426971",
-      "nickname": "Александра1605",
-      "old_power": 33454861,
-      "new_power": 34063679,
-      "delta": 608818
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367943090523",
+      "nickname": "вотвам",
+      "old_power": 38125771,
+      "new_power": 38039375,
+      "delta": -86396
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370501394779",
-      "nickname": "nik0sil",
-      "old_power": 32585810,
-      "new_power": 33907076,
-      "delta": 1321266
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368218423643",
+      "nickname": "Gesha0",
+      "old_power": 45779185,
+      "new_power": 37223753,
+      "delta": -8555432
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372098793819",
+      "nickname": "erosphyche",
+      "old_power": 39290102,
+      "new_power": 36385052,
+      "delta": -2905050
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371916087643",
+      "nickname": "TexxиШекк",
+      "old_power": 42883711,
+      "new_power": 35424818,
+      "delta": -7458893
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:370989646171",
       "nickname": "Тоха125",
-      "old_power": 35777056,
-      "new_power": 33277696,
-      "delta": -2499360
+      "old_power": 33277696,
+      "new_power": 35040026,
+      "delta": 1762330
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366763229531",
+      "nickname": "Легіон",
+      "old_power": 34166374,
+      "new_power": 35019013,
+      "delta": 852639
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373901828443",
+      "nickname": "золотаялилия",
+      "old_power": 39742765,
+      "new_power": 34931365,
+      "delta": -4811400
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373711216987",
+      "nickname": "₽Афродита₽",
+      "old_power": 34448564,
+      "new_power": 34606184,
+      "delta": 157620
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372037902683",
+      "nickname": "UniT",
+      "old_power": 37074086,
+      "new_power": 34516096,
+      "delta": -2557990
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:374704619867",
       "nickname": "Adelanta96",
-      "old_power": 40263787,
-      "new_power": 33237614,
-      "delta": -7026173
+      "old_power": 33237614,
+      "new_power": 34205639,
+      "delta": 968025
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:367106113883",
-      "nickname": "Оля»",
-      "old_power": 32536297,
-      "new_power": 32537272,
-      "delta": 975
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375332872539",
+      "nickname": "NovaNika",
+      "old_power": 61093278,
+      "new_power": 33438484,
+      "delta": -27654794
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370932064603",
-      "nickname": "babayka322",
-      "old_power": 31418742,
-      "new_power": 32216973,
-      "delta": 798231
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366318141787",
-      "nickname": "Pinky20",
-      "old_power": 31535175,
-      "new_power": 32144488,
-      "delta": 609313
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372230250843",
-      "nickname": "Оmеn",
-      "old_power": 32227156,
-      "new_power": 31159499,
-      "delta": -1067657
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374512206171",
-      "nickname": "senp",
-      "old_power": 40689908,
-      "new_power": 30944103,
-      "delta": -9745805
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:368415220059",
-      "nickname": "Chuvaaaak",
-      "old_power": 36213664,
-      "new_power": 29729341,
-      "delta": -6484323
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375192379739",
-      "nickname": "Amor-fati",
-      "old_power": 28892823,
-      "new_power": 29361878,
-      "delta": 469055
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:372259684699",
       "nickname": "LutaM",
-      "old_power": 39850744,
-      "new_power": 29146420,
-      "delta": -10704324
+      "old_power": 29146420,
+      "new_power": 33298425,
+      "delta": 4152005
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:480659202395",
-      "nickname": "AlexLisBLR",
-      "old_power": 30521461,
-      "new_power": 29035583,
-      "delta": -1485878
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366318141787",
+      "nickname": "Pinky20",
+      "old_power": 32144488,
+      "new_power": 33011137,
+      "delta": 866649
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375584604507",
-      "nickname": "беZликий",
-      "old_power": 31032456,
-      "new_power": 28720962,
-      "delta": -2311494
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370400092507",
+      "nickname": "Devilskill",
+      "old_power": 46698624,
+      "new_power": 33007192,
+      "delta": -13691432
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374761357659",
-      "nickname": "Andrei86",
-      "old_power": 28370498,
-      "new_power": 28366593,
-      "delta": -3905
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371013476699",
+      "nickname": "태희",
+      "old_power": 41822232,
+      "new_power": 31446318,
+      "delta": -10375914
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370072977755",
-      "nickname": "Brat1525",
-      "old_power": 27407168,
-      "new_power": 28308353,
-      "delta": 901185
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369111458139",
+      "nickname": "Yarrikk",
+      "old_power": 44674706,
+      "new_power": 30866494,
+      "delta": -13808212
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369781195099",
-      "nickname": "A-CENTURION",
-      "old_power": 28746217,
-      "new_power": 28184159,
-      "delta": -562058
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374512206171",
+      "nickname": "senp",
+      "old_power": 30944103,
+      "new_power": 30808905,
+      "delta": -135198
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371311411547",
-      "nickname": "nisheta",
-      "old_power": 27849753,
-      "new_power": 27871391,
-      "delta": 21638
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368415220059",
+      "nickname": "Chuvaaaak",
+      "old_power": 29729341,
+      "new_power": 30357621,
+      "delta": 628280
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:371242393947",
-      "nickname": "Kawat0",
-      "old_power": 36041204,
-      "new_power": 27618175,
-      "delta": -8423029
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:367160680795",
-      "nickname": "фунога",
-      "old_power": 27403356,
-      "new_power": 27535193,
-      "delta": 131837
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:369889124699",
-      "nickname": "Алла2026",
-      "old_power": 37626634,
-      "new_power": 27303606,
-      "delta": -10323028
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:367699099995",
       "nickname": "Sergius76",
-      "old_power": 45208269,
-      "new_power": 27276855,
-      "delta": -17931414
+      "old_power": 27276855,
+      "new_power": 29919178,
+      "delta": 2642323
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374231195995",
-      "nickname": "OLeoSantos",
-      "old_power": 48498574,
-      "new_power": 27005910,
-      "delta": -21492664
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372230250843",
+      "nickname": "Оmеn",
+      "old_power": 31159499,
+      "new_power": 29690438,
+      "delta": -1469061
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369781195099",
+      "nickname": "A-CENTURION",
+      "old_power": 28184159,
+      "new_power": 28805859,
+      "delta": 621700
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374761357659",
+      "nickname": "Andrei86",
+      "old_power": 28366593,
+      "new_power": 28420514,
+      "delta": 53921
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375192379739",
+      "nickname": "Amor-fati",
+      "old_power": 29361878,
+      "new_power": 28413725,
+      "delta": -948153
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371242393947",
+      "nickname": "Kawat0",
+      "old_power": 27618175,
+      "new_power": 28226176,
+      "delta": 608001
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:480659202395",
+      "nickname": "AlexLisBLR",
+      "old_power": 29035583,
+      "new_power": 27965868,
+      "delta": -1069715
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373977948507",
+      "nickname": "Kilkameow",
+      "old_power": 41536512,
+      "new_power": 27760021,
+      "delta": -13776491
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369889124699",
+      "nickname": "Алла2026",
+      "old_power": 27303606,
+      "new_power": 27652292,
+      "delta": 348686
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370072977755",
+      "nickname": "Brat1525",
+      "old_power": 28308353,
+      "new_power": 27280938,
+      "delta": -1027415
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:367947948379",
       "nickname": "LeBanano",
-      "old_power": 26441868,
-      "new_power": 26800542,
-      "delta": 358674
+      "old_power": 26800542,
+      "new_power": 27140375,
+      "delta": 339833
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:416402948443",
-      "nickname": "xDoctorPinky",
-      "old_power": 38397030,
-      "new_power": 26584099,
-      "delta": -11812931
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374231195995",
+      "nickname": "OLeoSantos",
+      "old_power": 27005910,
+      "new_power": 26986385,
+      "delta": -19525
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375274004827",
-      "nickname": "Invaders",
-      "old_power": 31238550,
-      "new_power": 25850359,
-      "delta": -5388191
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367160680795",
+      "nickname": "фунога",
+      "old_power": 27535193,
+      "new_power": 26411334,
+      "delta": -1123859
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:366139867483",
       "nickname": "миррарябова",
-      "old_power": 25289929,
-      "new_power": 25553740,
-      "delta": 263811
+      "old_power": 25553740,
+      "new_power": 25781994,
+      "delta": 228254
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:416402948443",
+      "nickname": "xDoctorPinky",
+      "old_power": 26584099,
+      "new_power": 25627826,
+      "delta": -956273
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375274004827",
+      "nickname": "Invaders",
+      "old_power": 25850359,
+      "new_power": 25434599,
+      "delta": -415760
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:371075817819",
       "nickname": "DoktorKvin",
-      "old_power": 24280812,
-      "new_power": 25400586,
-      "delta": 1119774
+      "old_power": 25400586,
+      "new_power": 23847596,
+      "delta": -1552990
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:368334135643",
-      "nickname": "Dariiaai",
-      "old_power": 29578577,
-      "new_power": 25328286,
-      "delta": -4250291
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367106113883",
+      "nickname": "Оля»",
+      "old_power": 32537272,
+      "new_power": 23503818,
+      "delta": -9033454
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374849708379",
-      "nickname": "WickedBanshee",
-      "old_power": 25165119,
-      "new_power": 25161214,
-      "delta": -3905
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371014426971",
+      "nickname": "Александра1605",
+      "old_power": 34063679,
+      "new_power": 21875606,
+      "delta": -12188073
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:366083957083",
       "nickname": "Новунохудонсор",
-      "old_power": 30314800,
-      "new_power": 23743264,
-      "delta": -6571536
+      "old_power": 23743264,
+      "new_power": 21851315,
+      "delta": -1891949
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370168521051",
-      "nickname": "Pynka",
-      "old_power": 23027696,
-      "new_power": 23032306,
-      "delta": 4610
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375584604507",
+      "nickname": "беZликий",
+      "old_power": 28720962,
+      "new_power": 21662725,
+      "delta": -7058237
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:373422260571",
-      "nickname": "molochnie",
-      "old_power": 27883957,
-      "new_power": 22365411,
-      "delta": -5518546
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:368194421083",
-      "nickname": "Евгений2609",
-      "old_power": 21131930,
-      "new_power": 22089719,
-      "delta": 957789
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372050575707",
-      "nickname": "Marik1205",
-      "old_power": 29101033,
-      "new_power": 21672301,
-      "delta": -7428732
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:374589186395",
-      "nickname": "7bob7",
-      "old_power": 42158547,
-      "new_power": 21580759,
-      "delta": -20577788
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:372440818011",
       "nickname": "НикSon",
-      "old_power": 31835071,
-      "new_power": 20794608,
-      "delta": -11040463
+      "old_power": 20794608,
+      "new_power": 21075701,
+      "delta": 281093
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370461835611",
-      "nickname": "Vitality91",
-      "old_power": 20580648,
-      "new_power": 20571347,
-      "delta": -9301
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:432340197723",
-      "nickname": "LЕЕCHI",
-      "old_power": 18371684,
-      "new_power": 20457954,
-      "delta": 2086270
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:387648987483",
-      "nickname": "MeriEnt97",
-      "old_power": 18924355,
-      "new_power": 19061030,
-      "delta": 136675
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:371382395227",
       "nickname": "Ася007",
-      "old_power": 19725792,
-      "new_power": 17196953,
-      "delta": -2528839
+      "old_power": 17196953,
+      "new_power": 20958024,
+      "delta": 3761071
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:370412314971",
-      "nickname": "fokir",
-      "old_power": 27772966,
-      "new_power": 14890371,
-      "delta": -12882595
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370932064603",
+      "nickname": "babayka322",
+      "old_power": 32216973,
+      "new_power": 20076250,
+      "delta": -12140723
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373422260571",
+      "nickname": "molochnie",
+      "old_power": 22365411,
+      "new_power": 19678285,
+      "delta": -2687126
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370461835611",
+      "nickname": "Vitality91",
+      "old_power": 20571347,
+      "new_power": 18288818,
+      "delta": -2282529
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374813024603",
+      "nickname": "Dashiks",
+      "old_power": 34574296,
+      "new_power": 15638170,
+      "delta": -18936126
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:432340197723",
+      "nickname": "LЕЕCHI",
+      "old_power": 20457954,
+      "new_power": 14875175,
+      "delta": -5582779
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:474609729883",
       "nickname": "VellToriya",
-      "old_power": 14602723,
-      "new_power": 14754137,
-      "delta": 151414
+      "old_power": 14754137,
+      "new_power": 14869073,
+      "delta": 114936
     },
     {
       "type": "power",
-      "at": "2026-11-28T15:40:06Z",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372079714651",
+      "nickname": "Нюшес",
+      "old_power": 33194581,
+      "new_power": 14185822,
+      "delta": -19008759
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
       "key": "id:507940880731",
       "nickname": "Нетрезваячистюля",
-      "old_power": 15516461,
-      "new_power": 13575849,
-      "delta": -1940612
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:372983595355",
-      "nickname": "Fratel",
-      "old_power": 19322672,
-      "new_power": 13039395,
-      "delta": -6283277
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375447142747",
-      "nickname": "Karneichik",
-      "old_power": 18445584,
-      "new_power": 12470018,
-      "delta": -5975566
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:375507886427",
-      "nickname": "Ssmit",
-      "old_power": 15057047,
-      "new_power": 9045700,
-      "delta": -6011347
-    },
-    {
-      "type": "power",
-      "at": "2026-11-28T15:40:06Z",
-      "key": "id:366772527451",
-      "nickname": "malik1004",
-      "old_power": 15805957,
-      "new_power": 8813695,
-      "delta": -6992262
+      "old_power": 13575849,
+      "new_power": 10993258,
+      "delta": -2582591
     }
   ],
   "member_events": [
-    {
-      "type": "left",
-      "at": "2026-11-15T22:56:56Z",
-      "key": "id:428589203803",
-      "nickname": "TuSha",
-      "power": 15262877
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366784512347",
-      "nickname": "Добряк89",
-      "old_power": 66668083,
-      "new_power": 67195469,
-      "delta": 527386
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366254883163",
-      "nickname": "AvaTarkа",
-      "old_power": 58023810,
-      "new_power": 60267308,
-      "delta": 2243498
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:365995680091",
-      "nickname": "누나~",
-      "old_power": 53463184,
-      "new_power": 55300610,
-      "delta": 1837426
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371436527963",
-      "nickname": "Buhayagryaz",
-      "old_power": 53144650,
-      "new_power": 54675841,
-      "delta": 1531191
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371337838939",
-      "nickname": "DJU",
-      "old_power": 52233188,
-      "new_power": 54391843,
-      "delta": 2158655
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372134789467",
-      "nickname": "6ixx",
-      "old_power": 47564024,
-      "new_power": 49649796,
-      "delta": 2085772
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373984723291",
-      "nickname": "yu’lsv",
-      "old_power": 46197372,
-      "new_power": 48498123,
-      "delta": 2300751
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371553206619",
-      "nickname": "Mimivirus",
-      "old_power": 44027165,
-      "new_power": 46118356,
-      "delta": 2091191
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370216075611",
-      "nickname": "-Borat-",
-      "old_power": 45781554,
-      "new_power": 45458756,
-      "delta": -322798
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374231195995",
-      "nickname": "OLeoSantos",
-      "old_power": 44813407,
-      "new_power": 45382563,
-      "delta": 569156
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366198841691",
-      "nickname": "Lelikkaramelkina",
-      "old_power": 44849102,
-      "new_power": 44968045,
-      "delta": 118943
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371980222811",
-      "nickname": "BezumeC",
-      "old_power": 41397466,
-      "new_power": 44164935,
-      "delta": 2767469
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370951553371",
-      "nickname": "Акkeрман",
-      "old_power": 41414562,
-      "new_power": 44101581,
-      "delta": 2687019
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372189962587",
-      "nickname": "Stex988",
-      "old_power": 42566837,
-      "new_power": 42954488,
-      "delta": 387651
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:375332872539",
-      "nickname": "VeronikaKlubnika",
-      "old_power": 42273999,
-      "new_power": 42621238,
-      "delta": 347239
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373526487387",
-      "nickname": "алимпум",
-      "old_power": 42906443,
-      "new_power": 42413900,
-      "delta": -492543
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373711216987",
-      "nickname": "₽Афродита₽",
-      "old_power": 39374899,
-      "new_power": 41169751,
-      "delta": 1794852
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372027261275",
-      "nickname": "Valenciaga",
-      "old_power": 38562648,
-      "new_power": 40155656,
-      "delta": 1593008
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373202370907",
-      "nickname": "АnAsTaSiA",
-      "old_power": 38641599,
-      "new_power": 39756885,
-      "delta": 1115286
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:368218423643",
-      "nickname": "Gesha0",
-      "old_power": 39652668,
-      "new_power": 39658668,
-      "delta": 6000
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371715211611",
-      "nickname": "YoganYoYo",
-      "old_power": 39203707,
-      "new_power": 39332187,
-      "delta": 128480
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369116389723",
-      "nickname": "Zlobniy69",
-      "old_power": 38506848,
-      "new_power": 39092609,
-      "delta": 585761
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369855627611",
-      "nickname": "6eJIo4ka",
-      "old_power": 38545701,
-      "new_power": 38913000,
-      "delta": 367299
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374319341915",
-      "nickname": "Dr110411",
-      "old_power": 38386457,
-      "new_power": 38687159,
-      "delta": 300702
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369483039067",
-      "nickname": "Kitiketik",
-      "old_power": 35786509,
-      "new_power": 38575313,
-      "delta": 2788804
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366664802651",
-      "nickname": "Владленович",
-      "old_power": 36558896,
-      "new_power": 38524435,
-      "delta": 1965539
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:391635812699",
-      "nickname": "darriko",
-      "old_power": 36504982,
-      "new_power": 38457262,
-      "delta": 1952280
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367699099995",
-      "nickname": "Sergius76",
-      "old_power": 37330230,
-      "new_power": 38180295,
-      "delta": 850065
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369809727835",
-      "nickname": "Rzhev",
-      "old_power": 32003530,
-      "new_power": 36995373,
-      "delta": 4991843
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369742397787",
-      "nickname": "Eclaira",
-      "old_power": 34378177,
-      "new_power": 35970905,
-      "delta": 1592728
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372902527323",
-      "nickname": "Ташунька",
-      "old_power": 35506245,
-      "new_power": 35548590,
-      "delta": 42345
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372113465691",
-      "nickname": "Danya722",
-      "old_power": 34900934,
-      "new_power": 34908793,
-      "delta": 7859
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374460383579",
-      "nickname": "Парампіту",
-      "old_power": 34637633,
-      "new_power": 34698395,
-      "delta": 60762
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366512382299",
-      "nickname": "Rinаа",
-      "old_power": 31093718,
-      "new_power": 33400912,
-      "delta": 2307194
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374855352667",
-      "nickname": "VOLk",
-      "old_power": 33394145,
-      "new_power": 33266365,
-      "delta": -127780
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370177270107",
-      "nickname": "Insektecyd",
-      "old_power": 30374107,
-      "new_power": 33232795,
-      "delta": 2858688
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366318141787",
-      "nickname": "Pinky20",
-      "old_power": 33243963,
-      "new_power": 33219170,
-      "delta": -24793
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372026589531",
-      "nickname": "Lalilap””",
-      "old_power": 30587888,
-      "new_power": 33027202,
-      "delta": 2439314
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:416402948443",
-      "nickname": "xDoctorPinky",
-      "old_power": 32007706,
-      "new_power": 32961688,
-      "delta": 953982
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371242393947",
-      "nickname": "Kawat0",
-      "old_power": 32600581,
-      "new_power": 32758513,
-      "delta": 157932
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366139867483",
-      "nickname": "миррарябова",
-      "old_power": 32387374,
-      "new_power": 32397674,
-      "delta": 10300
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369111458139",
-      "nickname": "Yarrikk",
-      "old_power": 31401327,
-      "new_power": 31768515,
-      "delta": 367188
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370932064603",
-      "nickname": "babayka322",
-      "old_power": 30988868,
-      "new_power": 31583135,
-      "delta": 594267
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374512206171",
-      "nickname": "senp",
-      "old_power": 29242221,
-      "new_power": 30903901,
-      "delta": 1661680
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:379919016283",
-      "nickname": "CORONZON",
-      "old_power": 25851118,
-      "new_power": 30024854,
-      "delta": 4173736
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373422260571",
-      "nickname": "molochnie",
-      "old_power": 28299250,
-      "new_power": 29842705,
-      "delta": 1543455
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371014426971",
-      "nickname": "Александра1605",
-      "old_power": 29644022,
-      "new_power": 29638697,
-      "delta": -5325
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372037902683",
-      "nickname": "UniT",
-      "old_power": 27983659,
-      "new_power": 29519512,
-      "delta": 1535853
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367943090523",
-      "nickname": "вотвам",
-      "old_power": 28063153,
-      "new_power": 29412983,
-      "delta": 1349830
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370400092507",
-      "nickname": "Devilskill",
-      "old_power": 27477082,
-      "new_power": 29402601,
-      "delta": 1925519
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374704619867",
-      "nickname": "Adelanta96",
-      "old_power": 28644765,
-      "new_power": 29320476,
-      "delta": 675711
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371916087643",
-      "nickname": "TexxиШекк",
-      "old_power": 26191634,
-      "new_power": 28572204,
-      "delta": 2380570
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370412314971",
-      "nickname": "fokir",
-      "old_power": 26672723,
-      "new_power": 28397179,
-      "delta": 1724456
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374589186395",
-      "nickname": "7bob7",
-      "old_power": 25994735,
-      "new_power": 28007604,
-      "delta": 2012869
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:375996907867",
-      "nickname": "LEECHI",
-      "old_power": 27639571,
-      "new_power": 27694400,
-      "delta": 54829
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373901828443",
-      "nickname": "золотаялилия",
-      "old_power": 27614930,
-      "new_power": 27685148,
-      "delta": 70218
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374761357659",
-      "nickname": "Andrei86",
-      "old_power": 27618301,
-      "new_power": 27626791,
-      "delta": 8490
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367796035931",
-      "nickname": "DocNAM",
-      "old_power": 26336733,
-      "new_power": 27363130,
-      "delta": 1026397
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:441192767835",
-      "nickname": "Rok7",
-      "old_power": 26874333,
-      "new_power": 27185307,
-      "delta": 310974
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369889124699",
-      "nickname": "Алла2026",
-      "old_power": 24893292,
-      "new_power": 26926686,
-      "delta": 2033394
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:369781195099",
-      "nickname": "A-CENTURION",
-      "old_power": 26101540,
-      "new_power": 26811487,
-      "delta": 709947
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371311411547",
-      "nickname": "cruxzol",
-      "old_power": 26467180,
-      "new_power": 26805841,
-      "delta": 338661
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372098793819",
-      "nickname": "erosphyche",
-      "old_power": 26376767,
-      "new_power": 26784257,
-      "delta": 407490
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367106113883",
-      "nickname": "Оля»",
-      "old_power": 25684428,
-      "new_power": 26619464,
-      "delta": 935036
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371013476699",
-      "nickname": "태희",
-      "old_power": 24518134,
-      "new_power": 26209798,
-      "delta": 1691664
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370989646171",
-      "nickname": "Тоха125",
-      "old_power": 24166271,
-      "new_power": 26133551,
-      "delta": 1967280
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372440818011",
-      "nickname": "НикSon",
-      "old_power": 25244644,
-      "new_power": 25104862,
-      "delta": -139782
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367160680795",
-      "nickname": "фунога",
-      "old_power": 24851044,
-      "new_power": 24816503,
-      "delta": -34541
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:368415220059",
-      "nickname": "Chuvaaaak",
-      "old_power": 22590160,
-      "new_power": 24579579,
-      "delta": 1989419
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:373567758683",
-      "nickname": "TyrbinaWR",
-      "old_power": 22623792,
-      "new_power": 24009960,
-      "delta": 1386168
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:375584604507",
-      "nickname": "беZликий",
-      "old_power": 21529523,
-      "new_power": 23813486,
-      "delta": 2283963
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:374849708379",
-      "nickname": "WickedBanshee",
-      "old_power": 23853791,
-      "new_power": 23727662,
-      "delta": -126129
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:375192379739",
-      "nickname": "Amor-fati",
-      "old_power": 22956813,
-      "new_power": 23712132,
-      "delta": 755319
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372050575707",
-      "nickname": "Marik1205",
-      "old_power": 21738431,
-      "new_power": 22589626,
-      "delta": 851195
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370072977755",
-      "nickname": "Brat1525",
-      "old_power": 21143334,
-      "new_power": 21669259,
-      "delta": 525925
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:366083957083",
-      "nickname": "Новунохудонсор",
-      "old_power": 20617745,
-      "new_power": 21338407,
-      "delta": 720662
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:370168521051",
-      "nickname": "Pynka",
-      "old_power": 21042722,
-      "new_power": 21133895,
-      "delta": 91173
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:372983595355",
-      "nickname": "Fratel",
-      "old_power": 19458359,
-      "new_power": 19562385,
-      "delta": 104026
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:367947948379",
-      "nickname": "LeBanano",
-      "old_power": 18469456,
-      "new_power": 19023512,
-      "delta": 554056
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:387648987483",
-      "nickname": "MeriEnt97",
-      "old_power": 18635327,
-      "new_power": 19004345,
-      "delta": 369018
-    },
-    {
-      "type": "power",
-      "at": "2026-11-16T16:00:33Z",
-      "key": "id:371075817819",
-      "nickname": "DoktorKvin",
-      "old_power": 14114053,
-      "new_power": 17135399,
-      "delta": 3021346
-    },
     {
       "type": "power",
       "at": "2026-11-16T16:00:33Z",
@@ -20170,9 +19306,747 @@
       "old_power": 15805957,
       "new_power": 8813695,
       "delta": -6992262
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371436527963",
+      "nickname": "Buhayagryaz",
+      "old_power": 68442678,
+      "new_power": 68552573,
+      "delta": 109895
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371980222811",
+      "nickname": "BezumeC",
+      "old_power": 73033025,
+      "new_power": 66621845,
+      "delta": -6411180
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366254883163",
+      "nickname": "AvaTarkа",
+      "old_power": 69559694,
+      "new_power": 66507996,
+      "delta": -3051698
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373984723291",
+      "nickname": "yu’lsv",
+      "old_power": 68642027,
+      "new_power": 66378915,
+      "delta": -2263112
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366664802651",
+      "nickname": "Владленович",
+      "old_power": 63680902,
+      "new_power": 63342390,
+      "delta": -338512
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366784512347",
+      "nickname": "Добряк89",
+      "old_power": 58335568,
+      "new_power": 57473274,
+      "delta": -862294
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372026589531",
+      "nickname": "Lalilap””",
+      "old_power": 62528526,
+      "new_power": 52671361,
+      "delta": -9857165
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372134789467",
+      "nickname": "6ixx",
+      "old_power": 57502439,
+      "new_power": 52205699,
+      "delta": -5296740
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373526487387",
+      "nickname": "алимпум",
+      "old_power": 51430946,
+      "new_power": 51643953,
+      "delta": 213007
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369809727835",
+      "nickname": "Rzhev",
+      "old_power": 54084679,
+      "new_power": 51229612,
+      "delta": -2855067
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369483039067",
+      "nickname": "Kitiketik",
+      "old_power": 48095094,
+      "new_power": 50723731,
+      "delta": 2628637
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370177270107",
+      "nickname": "Insektecyd",
+      "old_power": 48137966,
+      "new_power": 50491219,
+      "delta": 2353253
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372027261275",
+      "nickname": "Valenciaga",
+      "old_power": 64029383,
+      "new_power": 49979854,
+      "delta": -14049529
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370216075611",
+      "nickname": "•BOUNTY•",
+      "old_power": 49487830,
+      "new_power": 49400070,
+      "delta": -87760
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366198841691",
+      "nickname": "Lelikkaramelkina",
+      "old_power": 48629011,
+      "new_power": 49338041,
+      "delta": 709030
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371337838939",
+      "nickname": "DJU",
+      "old_power": 47508724,
+      "new_power": 48477987,
+      "delta": 969263
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368480674139",
+      "nickname": "Кэприсия",
+      "old_power": 58314080,
+      "new_power": 47299933,
+      "delta": -11014147
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:379919016283",
+      "nickname": "CORONZON",
+      "old_power": 55599806,
+      "new_power": 47136035,
+      "delta": -8463771
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:365995680091",
+      "nickname": "누나~",
+      "old_power": 46547527,
+      "new_power": 46936294,
+      "delta": 388767
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366512382299",
+      "nickname": "Rinаа",
+      "old_power": 49910692,
+      "new_power": 45259592,
+      "delta": -4651100
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372189962587",
+      "nickname": "Stex988",
+      "old_power": 53353926,
+      "new_power": 44674739,
+      "delta": -8679187
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367796035931",
+      "nickname": "DocNAM",
+      "old_power": 43688762,
+      "new_power": 44659560,
+      "delta": 970798
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:391635812699",
+      "nickname": "darriko",
+      "old_power": 51788915,
+      "new_power": 44495766,
+      "delta": -7293149
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371553206619",
+      "nickname": "Mimivirus",
+      "old_power": 61821817,
+      "new_power": 44326228,
+      "delta": -17495589
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373202370907",
+      "nickname": "БабаKапа",
+      "old_power": 41080175,
+      "new_power": 43165136,
+      "delta": 2084961
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374460383579",
+      "nickname": "Парампіту",
+      "old_power": 41891045,
+      "new_power": 42611017,
+      "delta": 719972
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372113465691",
+      "nickname": "Danya722",
+      "old_power": 42362690,
+      "new_power": 42401490,
+      "delta": 38800
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369855627611",
+      "nickname": "6eJIo4ka",
+      "old_power": 42546363,
+      "new_power": 42284190,
+      "delta": -262173
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371715211611",
+      "nickname": "YoganYoYo",
+      "old_power": 46083534,
+      "new_power": 41106789,
+      "delta": -4976745
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369742397787",
+      "nickname": "Eclaira",
+      "old_power": 35736309,
+      "new_power": 39983867,
+      "delta": 4247558
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372902527323",
+      "nickname": "Ташунька",
+      "old_power": 39303160,
+      "new_power": 39312695,
+      "delta": 9535
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370951553371",
+      "nickname": "Драка•за•Рис",
+      "old_power": 39001116,
+      "new_power": 38851584,
+      "delta": -149532
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374855352667",
+      "nickname": "VOLk",
+      "old_power": 38626863,
+      "new_power": 38517718,
+      "delta": -109145
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367943090523",
+      "nickname": "вотвам",
+      "old_power": 38125771,
+      "new_power": 38039375,
+      "delta": -86396
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368218423643",
+      "nickname": "Gesha0",
+      "old_power": 45779185,
+      "new_power": 37223753,
+      "delta": -8555432
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372098793819",
+      "nickname": "erosphyche",
+      "old_power": 39290102,
+      "new_power": 36385052,
+      "delta": -2905050
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371916087643",
+      "nickname": "TexxиШекк",
+      "old_power": 42883711,
+      "new_power": 35424818,
+      "delta": -7458893
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370989646171",
+      "nickname": "Тоха125",
+      "old_power": 33277696,
+      "new_power": 35040026,
+      "delta": 1762330
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366763229531",
+      "nickname": "Легіон",
+      "old_power": 34166374,
+      "new_power": 35019013,
+      "delta": 852639
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373901828443",
+      "nickname": "золотаялилия",
+      "old_power": 39742765,
+      "new_power": 34931365,
+      "delta": -4811400
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373711216987",
+      "nickname": "₽Афродита₽",
+      "old_power": 34448564,
+      "new_power": 34606184,
+      "delta": 157620
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372037902683",
+      "nickname": "UniT",
+      "old_power": 37074086,
+      "new_power": 34516096,
+      "delta": -2557990
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374704619867",
+      "nickname": "Adelanta96",
+      "old_power": 33237614,
+      "new_power": 34205639,
+      "delta": 968025
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375332872539",
+      "nickname": "NovaNika",
+      "old_power": 61093278,
+      "new_power": 33438484,
+      "delta": -27654794
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372259684699",
+      "nickname": "LutaM",
+      "old_power": 29146420,
+      "new_power": 33298425,
+      "delta": 4152005
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366318141787",
+      "nickname": "Pinky20",
+      "old_power": 32144488,
+      "new_power": 33011137,
+      "delta": 866649
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370400092507",
+      "nickname": "Devilskill",
+      "old_power": 46698624,
+      "new_power": 33007192,
+      "delta": -13691432
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371013476699",
+      "nickname": "태희",
+      "old_power": 41822232,
+      "new_power": 31446318,
+      "delta": -10375914
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369111458139",
+      "nickname": "Yarrikk",
+      "old_power": 44674706,
+      "new_power": 30866494,
+      "delta": -13808212
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374512206171",
+      "nickname": "senp",
+      "old_power": 30944103,
+      "new_power": 30808905,
+      "delta": -135198
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:368415220059",
+      "nickname": "Chuvaaaak",
+      "old_power": 29729341,
+      "new_power": 30357621,
+      "delta": 628280
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367699099995",
+      "nickname": "Sergius76",
+      "old_power": 27276855,
+      "new_power": 29919178,
+      "delta": 2642323
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372230250843",
+      "nickname": "Оmеn",
+      "old_power": 31159499,
+      "new_power": 29690438,
+      "delta": -1469061
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369781195099",
+      "nickname": "A-CENTURION",
+      "old_power": 28184159,
+      "new_power": 28805859,
+      "delta": 621700
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374761357659",
+      "nickname": "Andrei86",
+      "old_power": 28366593,
+      "new_power": 28420514,
+      "delta": 53921
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375192379739",
+      "nickname": "Amor-fati",
+      "old_power": 29361878,
+      "new_power": 28413725,
+      "delta": -948153
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371242393947",
+      "nickname": "Kawat0",
+      "old_power": 27618175,
+      "new_power": 28226176,
+      "delta": 608001
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:480659202395",
+      "nickname": "AlexLisBLR",
+      "old_power": 29035583,
+      "new_power": 27965868,
+      "delta": -1069715
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373977948507",
+      "nickname": "Kilkameow",
+      "old_power": 41536512,
+      "new_power": 27760021,
+      "delta": -13776491
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:369889124699",
+      "nickname": "Алла2026",
+      "old_power": 27303606,
+      "new_power": 27652292,
+      "delta": 348686
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370072977755",
+      "nickname": "Brat1525",
+      "old_power": 28308353,
+      "new_power": 27280938,
+      "delta": -1027415
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367947948379",
+      "nickname": "LeBanano",
+      "old_power": 26800542,
+      "new_power": 27140375,
+      "delta": 339833
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374231195995",
+      "nickname": "OLeoSantos",
+      "old_power": 27005910,
+      "new_power": 26986385,
+      "delta": -19525
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367160680795",
+      "nickname": "фунога",
+      "old_power": 27535193,
+      "new_power": 26411334,
+      "delta": -1123859
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366139867483",
+      "nickname": "миррарябова",
+      "old_power": 25553740,
+      "new_power": 25781994,
+      "delta": 228254
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:416402948443",
+      "nickname": "xDoctorPinky",
+      "old_power": 26584099,
+      "new_power": 25627826,
+      "delta": -956273
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375274004827",
+      "nickname": "Invaders",
+      "old_power": 25850359,
+      "new_power": 25434599,
+      "delta": -415760
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371075817819",
+      "nickname": "DoktorKvin",
+      "old_power": 25400586,
+      "new_power": 23847596,
+      "delta": -1552990
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:367106113883",
+      "nickname": "Оля»",
+      "old_power": 32537272,
+      "new_power": 23503818,
+      "delta": -9033454
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371014426971",
+      "nickname": "Александра1605",
+      "old_power": 34063679,
+      "new_power": 21875606,
+      "delta": -12188073
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:366083957083",
+      "nickname": "Новунохудонсор",
+      "old_power": 23743264,
+      "new_power": 21851315,
+      "delta": -1891949
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:375584604507",
+      "nickname": "беZликий",
+      "old_power": 28720962,
+      "new_power": 21662725,
+      "delta": -7058237
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372440818011",
+      "nickname": "НикSon",
+      "old_power": 20794608,
+      "new_power": 21075701,
+      "delta": 281093
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:371382395227",
+      "nickname": "Ася007",
+      "old_power": 17196953,
+      "new_power": 20958024,
+      "delta": 3761071
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370932064603",
+      "nickname": "babayka322",
+      "old_power": 32216973,
+      "new_power": 20076250,
+      "delta": -12140723
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:373422260571",
+      "nickname": "molochnie",
+      "old_power": 22365411,
+      "new_power": 19678285,
+      "delta": -2687126
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:370461835611",
+      "nickname": "Vitality91",
+      "old_power": 20571347,
+      "new_power": 18288818,
+      "delta": -2282529
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:374813024603",
+      "nickname": "Dashiks",
+      "old_power": 34574296,
+      "new_power": 15638170,
+      "delta": -18936126
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:432340197723",
+      "nickname": "LЕЕCHI",
+      "old_power": 20457954,
+      "new_power": 14875175,
+      "delta": -5582779
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:474609729883",
+      "nickname": "VellToriya",
+      "old_power": 14754137,
+      "new_power": 14869073,
+      "delta": 114936
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:372079714651",
+      "nickname": "Нюшес",
+      "old_power": 33194581,
+      "new_power": 14185822,
+      "delta": -19008759
+    },
+    {
+      "type": "power",
+      "at": "2026-11-28T23:45:01Z",
+      "key": "id:507940880731",
+      "nickname": "Нетрезваячистюля",
+      "old_power": 13575849,
+      "new_power": 10993258,
+      "delta": -2582591
     }
   ],
-  "attempted_at": "2026-11-28T15:40:04Z",
+  "attempted_at": "2026-11-28T23:44:58Z",
   "sources": {
     "codes": "https://lastasylum.gg/en/codes",
     "server": "https://lastasylum.gg/en/leaderboard/servers/347/alliance-power"
