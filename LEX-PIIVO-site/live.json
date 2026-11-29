@@ -1,8 +1,9 @@
 {
   "codes": {
-    "checked_at": "2026-11-28T23:44:58Z",
+    "checked_at": "2026-11-29T15:41:04Z",
     "source": "https://lastasylum.gg/en/codes",
     "active": [
+      "LAPGSTAR26",
       "LATHX26",
       "GSTAR777",
       "2026LAPGP",
@@ -20046,11 +20047,88 @@
       "delta": -2582591
     }
   ],
-  "attempted_at": "2026-11-28T23:44:58Z",
+  "attempted_at": "2026-11-29T15:41:03Z",
   "sources": {
     "codes": "https://lastasylum.gg/en/codes",
     "server": "https://lastasylum.gg/en/leaderboard/servers/347/alliance-power"
   },
-  "errors": {},
-  "diagnostics": {}
+  "errors": {
+    "alliance": "Alliance name differs from [LEX]PIIVO: Verify your browser"
+  },
+  "diagnostics": {
+    "server_title": "Alliances by power - Server #347 · Last Asylum Wiki",
+    "server_headings": [
+      "Server #347",
+      "Alliances by power"
+    ],
+    "alliance_link_count": 88,
+    "alliance_link_examples": [
+      "/en/leaderboard/alliance/67130089",
+      "/en/leaderboard/alliance/67130018",
+      "/en/leaderboard/alliance/67130033",
+      "/en/leaderboard/alliance/67131492",
+      "/en/leaderboard/alliance/67132942"
+    ],
+    "mentions_piivo": true,
+    "alliance_tab_html": "<title>Alliances by power - Server #347 · Last Asylum Wiki</title>",
+    "server_links_first": [
+      "/en/leaderboard/players/power",
+      "/en/leaderboard/alliances/power",
+      "/en/leaderboard/servers",
+      "/en/leaderboard/compare",
+      "/en/leaderboard/kings",
+      "/en/supporters",
+      "/en/leaderboard/search",
+      "/en/leaderboard/servers",
+      "/en/leaderboard/servers/346",
+      "/en/leaderboard/servers/348",
+      "/en/leaderboard/compare/servers?s=347",
+      "/en/leaderboard/servers/347",
+      "/en/leaderboard/servers/347/kills",
+      "/en/leaderboard/servers/347/damage",
+      "/en/leaderboard/servers/347/hero",
+      "/en/leaderboard/servers/347/heroes",
+      "/en/leaderboard/servers/347/alliance-power",
+      "/en/leaderboard/servers/347/alliance-kills",
+      "/en/leaderboard/servers/347/kings",
+      "/en/leaderboard/alliance/67130089",
+      "/en/leaderboard/alliance/67130018",
+      "/en/leaderboard/alliance/67130033",
+      "/en/leaderboard/alliance/67131492",
+      "/en/leaderboard/alliance/67132942",
+      "/en/leaderboard/alliance/67130725"
+    ],
+    "server_excerpt": [
+      "Players",
+      "Alliances",
+      "Servers",
+      "Compare",
+      "KvK",
+      "Supporters",
+      "🔍",
+      "Search",
+      "Servers",
+      "← #",
+      "346",
+      "#",
+      "348",
+      "→",
+      "Server #347",
+      "Share",
+      "⚖",
+      "Compare with other servers",
+      "Players by power",
+      "Players by kills",
+      "Players by gathering",
+      "Strongest Hero Rank",
+      "Hero Might Rank",
+      "Alliances by power",
+      "Alliances by kills",
+      "Former Kings",
+      "Alliances by power",
+      "#",
+      "Alliance",
+      "Power"
+    ]
+  }
 }
