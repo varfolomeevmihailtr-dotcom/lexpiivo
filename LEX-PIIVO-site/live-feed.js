@@ -17,7 +17,7 @@ async function load(force=false){
  if(!old&&!fresh)throw Error('Источники недоступны');
  if(!fresh?.alliance?.members?.length)return old;
  const trackerAt=Date.parse(fresh.alliance.checked_at);
- if(old?.alliance?.members?.length&&Date.parse(old.alliance.checked_at)>trackerAt+3*3600e3)return old;
+ if(old?.alliance?.members?.length&&Date.now()-trackerAt>36*3600e3&&Date.parse(old.alliance.checked_at)>trackerAt)return old;
  const previous=old?.alliance;
  const board=previous?.top_server_alliances;
  const history=[...(old?.history||[]).filter(x=>Date.parse(x.at)<Date.parse(fresh.history?.[0]?.at||fresh.alliance.checked_at)),...(fresh.history||[])].slice(-720);
@@ -57,7 +57,7 @@ function topPlayers(d){const members=d?.alliance?.members;if(!members?.length)re
 function trend(d){const h=(d?.history||[]).filter(x=>x.official_power);if(h.length<2)return '';const first=h[0],last=h[h.length-1],delta=BigInt(last.official_power)-BigInt(first.official_power);return '<p class="small muted">Изменение БМ за последние '+h.length+' снимков: <strong class="'+(delta>=0n?'lex-good':'lex-warn')+'">'+(delta>=0n?'+':'')+fmt(delta.toString())+'</strong></p>'}
 function renderFull(node,d){
  const a=d?.alliance,c=d?.codes;
- node.innerHTML='<div class="lex-live-top"><div><h2>Данные игры · сервер 347</h2><p>Состав обновляется через API каждый час, промокоды и рейтинг сервера — дважды в сутки. Ниже указан момент последнего успешного получения данных.</p></div><a href="#sync" class="btn ghost">Сверить игроков →</a></div>'+summary(d)+
+ node.innerHTML='<div class="lex-live-top"><div><h2>Данные игры · сервер 347</h2><p>Состав обновляется через API раз в сутки (07:05 МСК), промокоды и рейтинг сервера — дважды в сутки. Ниже указан момент последнего успешного получения данных.</p></div><a href="#sync" class="btn ghost">Сверить игроков →</a></div>'+summary(d)+
  '<div class="lex-live-cols"><section class="lex-live-box"><h3>Альянс [LEX] PIIVO</h3>'+ageHint(a?.checked_at)+
  (a?'<p>Источник: <a class="text-link" href="'+esc(a.source)+'" target="_blank" rel="noopener noreferrer">'+esc(a.name)+' ↗</a></p><p>Место по БМ: #'+fmt(a.server_rank)+' · официальная БМ: '+fmt(a.official_power)+'</p><p>Состав: '+fmt(a.member_count)+' игроков · сумма мощи участников: '+fmt(a.roster_power_sum)+'</p>':'<p>Состав автоматически ещё не получен. Офицер может загрузить JSON на странице «Состав из игры».</p>')+
  aboutError(d,'alliance')+
