@@ -1,6 +1,6 @@
 {
   "codes": {
-    "checked_at": "2026-12-07T00:21:56Z",
+    "checked_at": "2026-12-07T19:53:02Z",
     "source": "https://lastasylum.gg/en/codes",
     "active": [
       "K7N6X9Q2",
@@ -20048,7 +20048,7 @@
       "delta": -2582591
     }
   ],
-  "attempted_at": "2026-12-07T00:21:55Z",
+  "attempted_at": "2026-12-07T19:53:01Z",
   "sources": {
     "codes": "https://lastasylum.gg/en/codes",
     "server": "https://lastasylum.gg/en/leaderboard/servers/347/alliance-power"
@@ -20062,10 +20062,10 @@
       "Server #347",
       "Alliances by power"
     ],
-    "alliance_link_count": 83,
+    "alliance_link_count": 84,
     "alliance_link_examples": [
-      "/en/leaderboard/alliance/67130089",
       "/en/leaderboard/alliance/67130018",
+      "/en/leaderboard/alliance/67130089",
       "/en/leaderboard/alliance/67130033",
       "/en/leaderboard/alliance/67132942",
       "/en/leaderboard/alliance/67131492"
@@ -20092,12 +20092,12 @@
       "/en/leaderboard/servers/347/alliance-power",
       "/en/leaderboard/servers/347/alliance-kills",
       "/en/leaderboard/servers/347/kings",
-      "/en/leaderboard/alliance/67130089",
       "/en/leaderboard/alliance/67130018",
+      "/en/leaderboard/alliance/67130089",
       "/en/leaderboard/alliance/67130033",
       "/en/leaderboard/alliance/67132942",
       "/en/leaderboard/alliance/67131492",
-      "/en/leaderboard/alliance/67130078"
+      "/en/leaderboard/alliance/67130725"
     ],
     "server_excerpt": [
       "Players",
