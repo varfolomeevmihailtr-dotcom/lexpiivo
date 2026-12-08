@@ -23,17 +23,22 @@ function render(){
  if(!found.length){const small=document.createElement('small');small.textContent=players.length?'Игрок не найден. Обратись к R4, чтобы проверить состав.':'Пока нет данных о составе';results.append(small)}
 }
 search.addEventListener('input',()=>{selected=null;nick.value='';hidden.value='';render()});
-Promise.allSettled([fetch('./live.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}),(async()=>{const sb=window.supabase.createClient('https://mcmzwkomuwzjkvggicyf.supabase.co','sb_publishable_bYnfQgWXe_6YeqU_v8CktQ_mY09szxO',{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}});const {data,error}=await sb.from('lex_tracker_feed').select('snapshot').eq('id',1).maybeSingle();if(error)throw error;return data?.snapshot})()]).then(([old,tracker])=>{const a=tracker.status==='fulfilled'?tracker.value:null,b=old.status==='fulfilled'?old.value:null;return a?.alliance?.members?.length&&(!b?.alliance?.members?.length||Date.now()-Date.parse(a.alliance.checked_at)<=36*3600e3||Date.parse(a.alliance.checked_at)>=Date.parse(b.alliance.checked_at))?a:b}).then(d=>{
+function loadPlayers() {
+return Promise.allSettled([fetch('./live.json?t='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}),(async()=>{const sb=window.supabase.createClient('https://mcmzwkomuwzjkvggicyf.supabase.co','sb_publishable_bYnfQgWXe_6YeqU_v8CktQ_mY09szxO',{auth:{storageKey:'lex-roster-reader',persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}});const {data,error}=await sb.from('lex_tracker_feed').select('snapshot').eq('id',1).maybeSingle();if(error)throw error;return data?.snapshot})()]).then(([old,tracker])=>{const a=tracker.status==='fulfilled'?tracker.value:null,b=old.status==='fulfilled'?old.value:null;return a?.alliance?.members?.length&&(!b?.alliance?.members?.length||Date.now()-Date.parse(a.alliance.checked_at)<=36*3600e3||Date.parse(a.alliance.checked_at)>=Date.parse(b.alliance.checked_at))?a:b}).then(d=>{
  if(d?.alliance?.server!==347||!Array.isArray(d.alliance.members)||!d.alliance.members.length)throw Error('Список [LEX] на #347 не найден');
  players=d.alliance.members.filter(p=>p.game_player_id&&p.nickname&&[...p.nickname].length<=40);
  note.textContent='Найдено '+players.length+' игроков, проверено '+new Date(d.alliance.checked_at).toLocaleString('ru-RU')+'. Выбери свой ник.';
  render();
 }).catch(e=>{note.textContent='Не удалось загрузить игровой состав: '+e.message});
-form.addEventListener('submit',e=>{if(label.style.display==='none')return;
+}
+form.addEventListener('submit',e=>{if($('registration').hidden)return;
  if(!selected||nick.value!==selected.nickname||hidden.value!==selected.game_player_id){
   e.preventDefault();e.stopImmediatePropagation();status.textContent='Для регистрации сначала выбери ник из списка [LEX].';return
  }
 },true);
-const switchButton=$('switch');
-if(switchButton)switchButton.addEventListener('click',()=>setTimeout(()=>{if(label.style.display!=='none')render()},0));
+let loading;
+document.addEventListener('lex-registration-open', () => {
+ loading ??= loadPlayers();
+ render();
+});
 })();

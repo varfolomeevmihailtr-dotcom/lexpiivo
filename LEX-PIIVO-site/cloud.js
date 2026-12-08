@@ -10,7 +10,7 @@ async function flush(){if(busy||!dirty||!api.ready||!api.userId)return;busy=true
 api.queueSave=queueSave;api.flush=async()=>{clearTimeout(timer);await flush();return api.status};
 async function load(){const g=++generation;api.ready=false;api.userId=null;dirty=false;clearTimeout(timer);
  const {data:{user},error}=await sb.auth.getUser();if(g!==generation)return;
- if(error){report('Не удалось проверить вход: '+error.message);return}
+ if(error&&error.name!=='AuthSessionMissingError'){report('Не удалось проверить вход: '+error.message);return}
  if(!user){api.ready=true;report('Гостевой режим · локальное сохранение');api.lastLoad={kind:'guest'};api.onLoad?.(api.lastLoad);return}
  api.userId=user.id;
  report('Загружаем облачный профиль…');
