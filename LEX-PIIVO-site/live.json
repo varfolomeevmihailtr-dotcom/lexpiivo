@@ -1,6 +1,6 @@
 {
   "codes": {
-    "checked_at": "2026-12-08T18:44:05Z",
+    "checked_at": "2026-12-09T21:18:43Z",
     "source": "https://lastasylum.gg/en/codes",
     "active": [
       "K7N6X9Q2",
@@ -20048,7 +20048,7 @@
       "delta": -2582591
     }
   ],
-  "attempted_at": "2026-12-08T18:44:04Z",
+  "attempted_at": "2026-12-09T21:18:42Z",
   "sources": {
     "codes": "https://lastasylum.gg/en/codes",
     "server": "https://lastasylum.gg/en/leaderboard/servers/347/alliance-power"
@@ -20062,7 +20062,7 @@
       "Server #347",
       "Alliances by power"
     ],
-    "alliance_link_count": 85,
+    "alliance_link_count": 87,
     "alliance_link_examples": [
       "/en/leaderboard/alliance/67130089",
       "/en/leaderboard/alliance/67130018",
